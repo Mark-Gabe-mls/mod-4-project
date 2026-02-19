@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Art Gallery</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+  <header>
+    <h1>Art Gallery</h1>
+  </header>
+
+  <p id="error-message"></p>
+
+  <main>
+    <section id="art-details" class="hidden">
+      <h2 id="art-title">Essence Mascara Lash Princess</h2>
+      <img src="" alt="" id="art-thumbnail">
+      <p>Price: $<span id="art-price"></span></p>
+      <p id="art-description">The Essence Mascara Lash Princess is a popular mascara known for its volumizing and
+        lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.</p>
+      <p>Rating: <span id="art-rating"></span> / 5</p>
+    </section>
+
+    <section>
+      <h2 id="art-heading">Artwork (<span id="art-count">0</span>)</h2>
+
+      <form id="search-form">
+        <div>
+          <label for="query">Search</label>
+          <input type="text" id="query" name="query" placeholder="Search products..." required>
+        </div>
+        <button type="submit">Search</button>
+      </form>
+
+      <ul id="products-list">
+        <!-- fallback element -->
+        <li data-product-id="1">
+          <img src="https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp"
+            alt="Essence Mascara Lash Princess">
+          <h3>Essence Mascara Lash Princess</h3>
+          <p>$9.99</p>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+
+</html>
