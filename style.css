@@ -1,1 +1,24 @@
-#
+body {
+    padding: 0 15px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+}
+
+header>#headerLinks {
+    display: flex;
+    gap: 10px;
+}
+
+li {
+    list-style-type: none;
+}
+
+#artworkSearchGallery {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
