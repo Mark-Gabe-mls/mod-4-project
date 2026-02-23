@@ -1,0 +1,125 @@
+body {
+  padding: 0 15px;
+}
+
+#indexHtml {
+  height: 100vh;
+}
+
+li {
+  list-style-type: none;
+}
+
+.searchBarC {
+  border: 1px solid black;
+  border-radius: 10px;
+  padding: 0.55rem 8rem;
+}
+
+#artworkSearchGallery {
+  margin-top: 2rem;
+  margin-bottom: 5rem;
+}
+
+/* header styling */
+header {
+  display: flex;
+  justify-content: space-between;
+}
+
+header>#headerLinks {
+  display: flex;
+  gap: 10px;
+}
+
+h1>a {
+  text-decoration: none;
+  color: black;
+}
+
+h1>a:hover {
+  color: #800020;
+}
+
+/*header styling */
+
+/* gallery styling */
+#artworkSearchGallery {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#artGallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+#artGallery>li>img {
+  width: 500px;
+}
+
+#artgalleryList {
+  padding: 1rem;
+  border-radius: 5px;
+  border: 1px solid black;
+  transition: 0.3s ease;
+}
+
+#artgalleryList:hover {
+  background-color: antiquewhite;
+}
+
+.moreInfoBtn {
+  text-decoration: none;
+  color: black;
+  border: 1px solid black;
+  padding: 0.30rem 0.55rem;
+  font-weight: bold;
+  border-radius: 3px;
+  transition: 0.2s ease;
+}
+
+.moreInfoBtn:hover {
+  background-color: #800020;
+  color: ghostwhite;
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+#generateNewArtBtn {
+  margin-top: 2rem;
+  background: none;
+  border: 1px solid black;
+  padding: 0.30rem 0.55rem;
+  font-weight: bold;
+  border-radius: 3px;
+}
+
+#generateNewArtBtn:hover {
+  background-color: #800020;
+  color: ghostwhite;
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+/* gallery styling */
+
+/*Single Artwork styling */
+#goBackLink {
+  margin-left: 22%;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+#singleArtworkSec {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
