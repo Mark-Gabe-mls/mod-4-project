@@ -12,7 +12,7 @@
   <header>
     <h1>Digital Past Art</h1>
     <ul id="headerLinks">
-      <li><a href="#about">About</a></li>
+      <li><a href="index.html">About</a></li>
       <li><a href="favorites.html">Favorites</a></li>
       <li><a href="gallery.html">Gallery</a></li>
       <li><a href="">Login</a></li>
@@ -20,18 +20,14 @@
     </ul>
   </header>
   <main>
-    <section id="gallerySearch">
-      <form id="searchForm">
-        <input id="query" name="query" type="search" placeholder="Search for artist, artworks, keywords...">
-        <button type="submit">Search</button>
-      </form>
-    </section>
-    <section id="galleryGrid">
-      <!-- Art cards injected here by gallery.js -->
-    </section>
+    <form id="searchQuery">
+      <input id="searchBar" name="searchBar" type="search" placeholder="Search for artist, artworks, keywords...">
+      <button type="submit">Search</button>
+    </form>
+    <p id="errorMessage"></p>
+    <ul id="artGallery"></ul>
   </main>
-  <script src="fetch-api.js"></script>
-  <script src="gallery.js"></script>
+  <script type="module" src="gallery.js"></script>
 </body>
 
 </html>
