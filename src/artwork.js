@@ -1,3 +1,4 @@
+import { getArtById } from "./fetch-api.js";
 
 export const artwork = (obj) => {
     const artImg = document.querySelector('#artworkImg');
@@ -11,15 +12,29 @@ export const artwork = (obj) => {
     const pCreditLine = document.querySelector('#pCreditLine');
     const pCopyRight = document.querySelector('#pCopyRight');
 
-    artImg.src = obj.data.thumbnail.lqip;
-    h2Title.textContent = obj.data.title;
-    pArtistDisplay.textContent = obj.data.artistdisplay;
-    pDisplay.textContent = obj.data.mediumdisplay;
-    pShortDescription.textContent = obj.data.shortdescription;
-    pDescription.textContent = obj.data.description;
-    pCategoryTitles.textContent = obj.data.categorytitles;
-    pDimensions.textContent = obj.data.dimensions;
-    pCreditLine.textContent = obj.data.creditline;
-    pCopyRight.textContent = obj.data.copyrightnotice;
+    artImg.src = `https://www.artic.edu/iiif/2/${obj.data.image_id}/full/400,/0/default.jpg`;
+    h2Title.textContent = `Title: ${obj.data.title}`;
+    pArtistDisplay.textContent = `Artist Display: ${obj.data.artist_display}`;
+    pDisplay.textContent = `Medium: Display: ${obj.data.medium_display}`;
+    pShortDescription.textContent = `Short Description: ${obj.data.short_description}`;
+    pDescription.textContent = `Description: ${obj.data.description}`;
+    pCategoryTitles.textContent = `Category Titles: ${obj.data.category_titles}`;
+    pDimensions.textContent = `Dimensions: ${obj.data.dimensions}`;
+    pCreditLine.textContent = `Credit Line: ${obj.data.credit_line}`;
+    pCopyRight.textContent = `Copyright Notice: ${obj.data.copyright_notice}`;
 
+}
+
+const params = new URLSearchParams(window.location.search);
+const id = params.get('id');
+
+if(id) {
+    const response = await getArtById(id);
+    if(response === null) {
+        const p = document.querySelector('#errorMessage');
+        p.textContent = response;
+    } else {
+        console.log(response)
+        artwork(response);
+    }
 }
