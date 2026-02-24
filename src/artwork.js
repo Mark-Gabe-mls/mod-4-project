@@ -1,3 +1,4 @@
+import { createStarButton } from "./favorites-utils.js";
 import { getArtById } from "./fetch-api.js";
 
 export const artwork = (obj) => {
@@ -22,6 +23,16 @@ export const artwork = (obj) => {
     pDimensions.textContent = `Dimensions: ${obj.data.dimensions}`;
     pCreditLine.textContent = `Credit Line: ${obj.data.credit_line}`;
     pCopyRight.textContent = `Copyright Notice: ${obj.data.copyright_notice}`;
+
+    const starBtn = createStarButton({
+        id: obj.data.id,
+        title: obj.data.title,
+        artist_display: obj.data.artist_display,
+        image_id: obj.data.image_id
+    });
+
+   const li = document.querySelector('#artworkList') 
+   li.append(starBtn);
 
 }
 

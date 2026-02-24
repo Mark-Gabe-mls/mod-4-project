@@ -1,5 +1,6 @@
 body {
     padding: 0 15px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 #indexHtml {
@@ -122,4 +123,42 @@ h1 > a:hover {
     flex-direction: column;
     align-items: center;
     justify-content: center;
+}
+
+/*Single Artwork styling*/ 
+/*Favorite Artwork styling */
+
+.star-btn {
+    font-weight: bold;
+    border: none;
+    background: none;
+    margin: 1rem;
+    font-size: 1.5rem;
+    color: grey;
+    cursor: pointer;
+}
+
+.star-btn.favorited {
+    color: rgb(209, 178, 0);
+}
+
+.star-btn:hover {
+    transform: scale(1.2);
+}
+
+#favoritesGallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+#favoritesGallery > li {
+     padding: 1rem;
+    border-radius: 5px;
+    border: 1px solid black;
+    transition: 0.3s ease;
+}
+
+#favoritesGallery > li:hover {
+     background-color: antiquewhite;
 }

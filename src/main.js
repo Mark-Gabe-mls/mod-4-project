@@ -6,3 +6,4 @@
 
         searchQueryIndex.setAttribute('action', `gallery.html?search=${query}`);
     })
+    

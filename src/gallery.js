@@ -1,3 +1,4 @@
+import { createStarButton } from "./favorites-utils.js";
 import { getArt, getArtBySearchTerm } from "./fetch-api.js";
 
 export const renderAllArtwork = (artworks) => {
@@ -23,7 +24,14 @@ const ul = document.querySelector('#artGallery');
         aLink.classList.add('moreInfoBtn');
         aLink.textContent = 'More Info';
 
-        li.append(img, pTitle, pArtistDisplay, aLink);
+        const starBtn = createStarButton({
+            id: obj.id,
+            title: obj.title,
+            artist_display: obj.artist_display,
+            image_id: obj.image_id
+        });
+
+        li.append(img, pTitle, pArtistDisplay, aLink, starBtn);
         ul.append(li);
 
     })
@@ -47,19 +55,20 @@ const response = await getArt(randomNum);
 
 const searchQuery = document.querySelector('#searchQuery')
 
-  searchQuery.addEventListener('submit', async (event) => {
+  searchQuery.addEventListener('submit', (event) => {
         event.preventDefault();
         const query = searchQuery.elements.searchBar.value;
 
-        const response = await getArtBySearchTerm(query);
-        if(response === null) {
-        const p = document.querySelector('#errorMessage')
-        p.textContent = response.error;
-    } else {
-        console.log(response.data)
-        renderAllArtwork(response.data);
-    }
+        window.location.href = `gallery.html?search=${query}`;
 
-      searchQuery.reset();
+    //     const response = await getArtBySearchTerm(query);
+    //     if(response === null) {
+    //     const p = document.querySelector('#errorMessage')
+    //     p.textContent = response.error;
+    // } else {
+    //     console.log(response.data)
+    //     renderAllArtwork(response.data);
+    // }
+
+    //   searchQuery.reset();
     });
-
