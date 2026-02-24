@@ -7,7 +7,7 @@ export const getArt = (page) => {
       return response.json();
     })
     .then((data) => {
-      console.log(data)
+        console.log(data)
       return { data: data, error: null };
     })
     .catch((error) => {
