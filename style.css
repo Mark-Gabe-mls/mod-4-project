@@ -24,13 +24,13 @@ li {
 
 /* header styling */
 header {
-    display: flex;
-    justify-content: space-between;
+  display: flex;
+  justify-content: space-between;
 }
 
 header>#headerLinks {
-    display: flex;
-    gap: 10px;
+  display: flex;
+  gap: 10px;
 }
 
 h1 > a {
