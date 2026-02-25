@@ -60,15 +60,4 @@ const searchQuery = document.querySelector('#searchQuery')
         const query = searchQuery.elements.searchBar.value;
 
         window.location.href = `gallery.html?search=${query}`;
-
-    //     const response = await getArtBySearchTerm(query);
-    //     if(response === null) {
-    //     const p = document.querySelector('#errorMessage')
-    //     p.textContent = response.error;
-    // } else {
-    //     console.log(response.data)
-    //     renderAllArtwork(response.data);
-    // }
-
-    //   searchQuery.reset();
     });
