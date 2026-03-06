@@ -1,6 +1,6 @@
 body {
     padding: 0 15px;
-    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 header {
@@ -19,31 +19,32 @@ li {
 }
 
 .searchBarC {
-  padding: 14px 8rem;
-  font-size: 1rem;
-  border: 2px solid #ccc;
-  border-radius: 30px;
-  outline: none;
-  background-color: #f9f9f9;
-  color: #333;
+    padding: 14px 8rem;
+    font-size: 1rem;
+    border: 2px solid #ccc;
+    border-radius: 30px;
+    outline: none;
+    background-color: #f9f9f9;
+    color: #333;
 }
 
-#artworkSearchGallery > .forBtnStyling > button {
-  padding: 5px 10px;
-  font-size: 1rem;
-  font-weight: bold;
-  background-color: white;
-  color:  black;
-  border: 2px solid #333;
-  border-radius: 30px;
-  cursor: pointer;
+#artworkSearchGallery>.forBtnStyling>button {
+    padding: 5px 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    background-color: white;
+    color: black;
+    border: 2px solid #333;
+    border-radius: 30px;
+    cursor: pointer;
 }
-#artworkSearchGallery > .forBtnStyling > button:hover {
+
+#artworkSearchGallery>.forBtnStyling>button:hover {
     background-color: #800020;
-    color:ghostwhite;
+    color: ghostwhite;
     transform: scale(1.05);
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-    cursor:pointer;
+    cursor: pointer;
 }
 
 #artworkSearchGallery {
@@ -53,31 +54,31 @@ li {
 
 /* header styling */
 header {
-  display: flex;
-  justify-content: space-between;
+    display: flex;
+    justify-content: space-between;
 }
 
 header>#headerLinks {
-  display: flex;
-  gap: 10px;
+    display: flex;
+    gap: 10px;
 }
 
-h1 > a {
+h1>a {
     text-decoration: none;
     color: black;
 }
 
-h1 > a:hover {
+h1>a:hover {
     color: #800020;
 }
 
-li > a {
+li>a {
     font-size: 1.20rem;
     text-decoration: none;
     color: black;
 }
 
-li > a:hover {
+li>a:hover {
     color: #800020;
 }
 
@@ -85,7 +86,7 @@ li > a:hover {
 
 /*index styling */
 
-#allArtwork > button {
+#allArtwork>button {
     text-decoration: none;
     font-size: 1.15rem;
     color: black;
@@ -97,17 +98,17 @@ li > a:hover {
     transition: 0.2s ease;
 }
 
-#artworkSearchGallery > p {
+#artworkSearchGallery>p {
     font-size: 1.5rem;
     font-weight: bold;
 }
 
-#allArtwork > button:hover {
+#allArtwork>button:hover {
     background-color: #800020;
-    color:ghostwhite;
+    color: ghostwhite;
     transform: scale(1.05);
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-    cursor:pointer;
+    cursor: pointer;
 }
 
 /* gallery styling */
@@ -124,8 +125,8 @@ li > a:hover {
     gap: 15px;
 }
 
-#artGallery > li > img {
-    width: 500px;
+#artGallery>li>img {
+    width: 400px;
 }
 
 #artgalleryList {
@@ -151,10 +152,10 @@ li > a:hover {
 
 .moreInfoBtn:hover {
     background-color: #800020;
-    color:ghostwhite;
+    color: ghostwhite;
     transform: scale(1.05);
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-    cursor:pointer;
+    cursor: pointer;
 }
 
 #generateNewArtBtn {
@@ -169,10 +170,10 @@ li > a:hover {
 
 #generateNewArtBtn:hover {
     background-color: #800020;
-    color:ghostwhite;
+    color: ghostwhite;
     transform: scale(1.05);
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-    cursor:pointer;
+    cursor: pointer;
 }
 
 /* gallery styling */
@@ -192,7 +193,7 @@ li > a:hover {
     justify-content: center;
 }
 
-/*Single Artwork styling*/ 
+/*Single Artwork styling*/
 /*Favorite Artwork styling */
 
 .star-btn {
@@ -219,13 +220,13 @@ li > a:hover {
     gap: 15px;
 }
 
-#favoritesGallery > li {
-     padding: 1rem;
+#favoritesGallery>li {
+    padding: 1rem;
     border-radius: 5px;
     border: 1px solid black;
     transition: 0.3s ease;
 }
 
-#favoritesGallery > li:hover {
-     background-color: antiquewhite;
+#favoritesGallery>li:hover {
+    background-color: antiquewhite;
 }

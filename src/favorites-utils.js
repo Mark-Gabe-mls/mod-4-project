@@ -25,7 +25,7 @@ export const removeFavorite = (id) => {
 };
 
 export const toggleFavorite = (artwork) => {
-    if(isFavorited(artwork.id)) {
+    if (isFavorited(artwork.id)) {
         removeFavorite(artwork.id);
         return false;
     } else {
@@ -39,7 +39,7 @@ export const createStarButton = (artworkData) => {
     btn.classList.add('star-btn');
 
     btn.textContent = isFavorited(artworkData.id) ? '★' : '☆';
-    btn.classList.toggle('favorited', isFavorited(artworkData.id));
+    btn.classList.toggle('favorited', isFavorited(artworkData.id))
 
     btn.addEventListener('click', (event) => {
         event.preventDefault()
@@ -49,5 +49,5 @@ export const createStarButton = (artworkData) => {
     })
 
     return btn;
-    
+
 }
