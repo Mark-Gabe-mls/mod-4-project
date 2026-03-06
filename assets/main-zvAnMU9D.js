@@ -1,0 +1,1 @@
+import"./style-B5USAWLY.js";const e=document.querySelector("#searchQueryIndex");e.addEventListener("submit",r=>{const t=e.elements.searchBarIndex.value;e.setAttribute("action",`gallery.html?search=${t}`)});
